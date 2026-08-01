@@ -1,2 +1,1 @@
-#https://i.pinimg.com/474x/d1/84/fc/d184fc4185057abf91d6e6126e1eab08.jpg -
-ok
+![image alt](https://cdn.discordapp.com/attachments/1523950120159154266/1533049137866735767/Untitled50_20260801174943.png?ex=6a6f12c5&is=6a6dc145&hm=5a8b30587d6b49972017c797c7dc34d44758fc0e892f643dbdcbeda779828155& )
