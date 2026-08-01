@@ -1,1 +1,1 @@
-![image alt](https://cdn.discordapp.com/attachments/1523950120159154266/1533051257185501204/Untitled52_20260801175725.png?ex=6a6f14be&is=6a6dc33e&hm=21464fc762828d5438d5c728d43042089a3e35b4befdaa2e8bce71509a308165& )
+![image alt]()
